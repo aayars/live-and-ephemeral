@@ -5,4 +5,4 @@ Pillow>=9.4.0
 # pupil_labs_uvc==1.0.0b7
 pyobjc-core==11.1
 python-rtmidi>=1.4.10
-requests==2.32.4
+requests==2.33.0
